@@ -6,5 +6,12 @@ import lombok.Data;
 @Table(name = "sale_items")
 @Data
 public class SaleItem {
-    
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Integer id;
+
+    private Integer productId; 
+    private String productTitle; 
+    private Integer quantity;
+    private Double price;
 }
